@@ -39,6 +39,7 @@ import balancer from './dapp_Balancer.png'
 import telcoin from './dapp_Telcoin.png'
 import varenx from './dapp_Varenx.png'
 import matcha from './dapp_Matcha.png'
+import bitpont from './dapp_bitpont.png'
 import masq_icon from './masq_icon.png'
 import social from './social.svg'
 import youtube from './dapp_Youtube.png'
@@ -103,6 +104,7 @@ export default {
     uniswap,
     varenx,
     matcha,
+    bitpont,
     social,
     youtube,
     utilities,

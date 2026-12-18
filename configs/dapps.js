@@ -409,6 +409,17 @@ export const categoriesData = [
           url: dapps.matcha,
         },
       },
+      {
+        id: 7,
+        name: 'Bitpont',
+        description:
+          'Compare token swap quotes on Base and check the minimum received, gas estimate and fees before signing.',
+        favorite: false,
+        link: 'https://www.bitpont.com/swap/base/',
+        icon: {
+          url: dapps.bitpont,
+        },
+      },
     ],
   },
   {
